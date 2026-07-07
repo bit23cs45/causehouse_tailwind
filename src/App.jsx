@@ -1,10 +1,14 @@
-import React from 'react'
-import Navbar from './Navbar'
+import React from "react";
+import Navbar from "./Navbar";
+import Bottom from "./bottom";
 
 function App() {
   return (
-    <Navbar/>
-  )
+    <>
+      <Navbar />
+      <Bottom />
+    </>
+  );
 }
 
-export default App
+export default App;
